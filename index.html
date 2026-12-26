@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  Style: a drafted elevation that turns into the finished house. The drawing is traced from their own photo, and the controls sit in the drawing's title block
+  Fonts: Prata / Mulish
+  Color strategy: Committed blueprint blue with white line work, basswood tan for the family, orange taken from the Amyx logo
+  Palette (OKLCH): sheet 0.33 0.085 258 | paper 0.975 0.005 240 | basswood 0.82 0.065 75 | orange 0.68 0.17 48 | ink 0.24 0.045 260
+  Centerpiece: move the wash from drawing to finished home, pick what you need to park, push the back wall out, and see which Amyx plan already has that garage, drawn to scale
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amyx Homes | Custom home builder in Boise, Meridian, Eagle, Nampa and Star</title>
+<meta name="description" content="Need that wall pushed out? Try it on the drawing. Amyx Homes builds custom homes and RV garage plans across the Treasure Valley. Call (208) 939-5665.">
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://foresight-productions.github.io/fp-demo-amyxhomes/">
+<meta property="og:title" content="Amyx Homes | Need that wall pushed out?">
+<meta property="og:description" content="Custom homes and RV garage plans in Boise, Eagle, Meridian, Nampa and Star. Try your changes on the drawing, then ask.">
+<meta property="og:image" content="https://foresight-productions.github.io/fp-demo-amyxhomes/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A blueprint elevation of an Amyx home turning into the finished three-door garage, beside the words Need that wall pushed out?">
+<meta property="og:site_name" content="Amyx Homes">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Amyx Homes | Need that wall pushed out?">
+<meta name="twitter:description" content="Custom homes and RV garage plans in Boise, Eagle, Meridian, Nampa and Star. Try your changes on the drawing, then ask.">
+<meta name="twitter:image" content="https://foresight-productions.github.io/fp-demo-amyxhomes/assets/og.png">
+<link rel="icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800&family=Prata&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Amyx Homes","url":"https://amyxhomes.com/","telephone":"+1-208-939-5665","email":"anthony@amyxhomes.com","address":{"@type":"PostalAddress","streetAddress":"13967 W Wainwright Dr #102","addressLocality":"Boise","addressRegion":"ID","postalCode":"83713","addressCountry":"US"},"areaServed":["Boise","Eagle","Meridian","Nampa","Star"]}</script>
+<style>
+:root{--sheet:oklch(0.33 0.085 258);--sheet-deep:oklch(0.26 0.07 260);--paper:oklch(0.975 0.005 240);--paper2:oklch(0.94 0.012 245);--bass:oklch(0.82 0.065 75);--orange:oklch(0.68 0.17 48);--ink:oklch(0.24 0.045 260);--ink2:oklch(0.42 0.04 258);--rule:oklch(0.78 0.03 250);--out:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{font:500 1.05rem/1.62 Mulish,sans-serif;color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums lining-nums}
+::selection{background:var(--orange);color:var(--ink)}:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:2px}
+img{max-width:100%;height:auto;display:block}h1,h2,h3{font-family:Prata,serif;font-weight:400;line-height:1.12;letter-spacing:-.012em;text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.1vw,3.5rem)}p{text-wrap:pretty}a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1.5px}
+.w{width:min(1240px,100% - 2.5rem);margin-inline:auto}
+#nav{position:sticky;top:0;z-index:30;background:var(--paper);height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 max(1.25rem,calc(50vw - 620px));border-bottom:1px solid var(--rule)}
+#nav>a img{width:193px}#nav>a{display:flex;align-items:center;min-height:48px;position:relative;z-index:2}
+.nav-links{display:flex;gap:2rem;align-items:center;list-style:none;padding:0}.nav-links a{text-decoration:none;font-weight:700;font-size:.97rem;display:inline-flex;align-items:center;min-height:44px}.nav-links a:not(.call):hover{text-decoration:underline;text-decoration-color:var(--orange)}
+.nav-links .call{background:var(--sheet);color:var(--paper);padding:0 1.15rem;transition:background .2s}.nav-links .call:hover{background:var(--sheet-deep)}
+.nav-toggle{display:none;width:48px;height:48px;border:0;background:none;color:inherit;cursor:pointer;position:relative;z-index:2;margin-right:-10px}.nav-toggle i{position:absolute;left:11px;right:11px;height:2.5px;background:currentColor;transition:transform .35s var(--out)}.nav-toggle i:nth-child(1){top:18px}.nav-toggle i:nth-child(2){top:28px}
+[aria-expanded=true]>i:nth-child(1){transform:translateY(5px) rotate(45deg)}[aria-expanded=true]>i:nth-child(2){transform:translateY(-5px) rotate(-45deg)}
+/* hero */
+.hero{display:flex;flex-direction:column;min-height:max(700px,calc(100svh - 72px));background:var(--sheet)}
+.view{position:relative;flex:1;overflow:hidden;color:var(--paper)}
+.stage{position:absolute;inset:0}.stage canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .7s;pointer-events:none}.scene-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 50%}.stage.scene-on .scene-poster{visibility:hidden;transition:visibility 0s .8s}
+.lead{position:absolute;z-index:2;top:clamp(2rem,8.5vh,5.4rem);left:max(1.25rem,calc(50vw - 620px));width:min(33rem,42vw)}
+h1{font-size:clamp(2.7rem,5vw,4.7rem);line-height:1.13}.lead p{margin-top:1.3rem;max-width:27rem;font-size:1.14rem;color:oklch(0.95 0.015 245)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.6rem 1.5rem;font:800 1rem Mulish,sans-serif;text-decoration:none;border:0;background:var(--orange);color:var(--ink);cursor:pointer;transition:background .2s}.btn:hover{background:oklch(0.74 0.16 52)}.lead .btn{margin-top:1.7rem}
+.wash{position:absolute;z-index:2;right:max(1.25rem,calc(50vw - 620px));bottom:1.25rem;width:min(400px,calc(100% - 2.5rem));background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:.15rem 1rem;display:grid;grid-template-columns:auto 1fr auto;gap:.9rem;align-items:center;font-weight:800;font-size:.95rem}.wash input[type=range]{margin:0}
+/* title block */
+.tb{position:relative;z-index:3;background:var(--paper);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);display:grid;grid-template-columns:350px 230px minmax(300px,1fr) 300px;padding-inline:max(0px,calc(50vw - 640px))}
+.cell{padding:1rem 1.25rem 1.05rem;border-right:1px solid var(--ink);border-left:0;min-width:0}.tb .cell:last-child{border-right:0}
+.cell>b,.cell legend{float:left;margin-bottom:.55rem;display:flex;justify-content:space-between;width:100%;font-weight:800;font-size:.98rem;padding:0;line-height:1.35}.cell output{color:oklch(0.5 0.15 42)}fieldset{border:0;min-width:0}fieldset.cell{border-right:1px solid var(--ink)}.seg{clear:both;margin-top:0!important}.fine{font-size:.86rem;line-height:1.45;color:var(--ink2);margin-top:.7rem}
+.seg{display:flex;flex-wrap:wrap;margin-top:.55rem;gap:6px}.seg label{position:relative;flex:1 1 30%}.seg input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;margin:0}.seg span{display:flex;align-items:center;justify-content:center;min-height:46px;padding:0 .6rem;border:1.5px solid var(--ink);font-weight:700;font-size:.94rem;white-space:nowrap;transition:background .2s,color .2s}.seg input:hover+span{background:var(--paper2)}.seg input:checked+span{background:var(--sheet);color:var(--paper)}.seg input:focus-visible+span{outline:3px solid var(--orange);outline-offset:2px}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:46px;background:none;margin-top:.55rem;cursor:pointer;display:block}
+input[type=range]::-webkit-slider-runnable-track{height:14px;border-bottom:2px solid var(--ink);background:repeating-linear-gradient(90deg,var(--ink) 0 1.5px,transparent 1.5px calc((100% - 1.5px)/12))}input[type=range]::-moz-range-track{height:14px;border-bottom:2px solid var(--ink);background:repeating-linear-gradient(90deg,var(--ink) 0 1.5px,transparent 1.5px calc((100% - 1.5px)/12))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:34px;margin-top:-10px;background:var(--orange);border:2px solid var(--ink)}input[type=range]::-moz-range-thumb{width:16px;height:30px;background:var(--orange);border:2px solid var(--ink);border-radius:0}
+.cell output{white-space:nowrap}.plan svg{display:block;width:100%;max-width:330px;height:auto}.plan .wl{fill:none;stroke:var(--ink);stroke-width:4}.plan .th{fill:none;stroke:var(--ink);stroke-width:1.2}.plan .ds{stroke-dasharray:5 4}.plan .ad{fill:none;stroke:oklch(0.6 0.17 45);stroke-width:4}.plan .ht{stroke:oklch(0.68 0.17 48);stroke-width:1.4}.plan text{font:800 13px Mulish,sans-serif;fill:var(--ink)}.plan .ot{fill:oklch(0.5 0.15 42)}
+.match{min-height:172px}.match p{font-size:.95rem;line-height:1.45;color:var(--ink2)}.match strong{font:400 1.42rem/1.2 Prata,serif;color:var(--ink);display:block;margin:.05rem 0 .25rem}.match a{font-weight:800;color:var(--ink);display:inline-flex;align-items:center;min-height:44px;margin-bottom:-.7rem}
+/* ask */
+.ask{padding:clamp(4.5rem,9vw,8rem) 0 clamp(4rem,8vw,7rem)}
+.ask-g{display:grid;grid-template-columns:repeat(12,1fr);column-gap:1.5rem;align-items:start}
+.ask h2{grid-column:1/8}.ask .in{grid-column:8/13;align-self:end;font-size:1.13rem;color:var(--ink2)}
+.ask figure:nth-of-type(1){grid-column:1/8;margin-top:3rem}.ask figure:nth-of-type(2){grid-column:8/13;margin-top:3rem}.ask figure:nth-of-type(3){grid-column:1/6;margin-top:2.6rem}.ask figure:nth-of-type(4){grid-column:6/13;margin-top:2.6rem}
+.ask img{width:100%;object-fit:cover}.ask figure:nth-of-type(1) img{aspect-ratio:1.4}.ask figure:nth-of-type(2) img{aspect-ratio:.985}.ask figure:nth-of-type(3) img{aspect-ratio:.985}.ask figure:nth-of-type(4) img{aspect-ratio:1.4}
+figcaption{margin-top:.9rem;max-width:32rem}figcaption b{display:block;font:400 1.35rem/1.3 Prata,serif}
+/* plans */
+.plans{background:var(--paper2);padding:clamp(4.5rem,8vw,7rem) 0}.plans .top{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:2.4rem}.plans .top p{max-width:30rem;color:var(--ink2)}
+.row{display:grid;grid-template-columns:2.3fr .55fr .6fr .8fr .8fr 3fr 28px;gap:1rem;align-items:center}
+.hd{font-weight:800;font-size:.92rem;padding:.6rem 0;border-bottom:2px solid var(--ink)}
+.plans details{border-bottom:1px solid var(--rule)}.plans summary{list-style:none;cursor:pointer;min-height:66px;padding:.5rem 0}.plans summary::-webkit-details-marker{display:none}.plans summary h3{font-size:1.5rem}.plans summary:hover h3{text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:2px;text-underline-offset:.2em}
+.plans summary i{width:16px;height:16px;position:relative;justify-self:end}.plans summary i:before,.plans summary i:after{content:"";position:absolute;background:var(--ink);left:0;right:0;top:7px;height:2.2px;transition:transform .35s var(--out)}.plans summary i:after{transform:rotate(90deg)}details[open] summary i:after{transform:none}
+.bar{display:flex;align-items:center;gap:.7rem;font-weight:700;font-size:.95rem}.bar u{display:block;height:20px;width:calc(var(--d)/65*68%);background:var(--sheet) repeating-linear-gradient(90deg,oklch(0.9 0.03 240/.55) 0 1px,transparent 1px calc(100%/(var(--d)/5)));flex:none}.bar em{font-style:normal;white-space:nowrap}.sm{display:none}
+.body{display:grid;grid-template-columns:400px 1fr;gap:2.2rem;padding:.6rem 0 2.2rem;align-items:center}.body.t{grid-template-columns:1fr}.body p{max-width:60ch}.body p+p{margin-top:.8rem}.txt{background:none;border:0;padding:0;font:800 1rem Mulish,sans-serif;color:var(--ink);text-decoration:underline;text-underline-offset:.25em;text-decoration-color:var(--orange);text-decoration-thickness:2px;cursor:pointer;min-height:44px;margin-top:.7rem}
+details:not([open])>.body{display:none}
+/* family */
+.fam{background:var(--bass);overflow:hidden}.fam .w{display:grid;grid-template-columns:minmax(0,1.28fr) minmax(0,1fr);gap:3rem;align-items:end}
+.who{align-self:stretch;display:flex;flex-direction:column;padding-top:clamp(4rem,7vw,6.5rem)}.fam h2{max-width:11em}.crew{position:relative;margin-top:auto;padding-top:3rem}.crew:before{content:"";position:absolute;left:2%;right:-8%;bottom:0;height:46%;background:linear-gradient(100deg,oklch(0.55 0.07 65/.55),oklch(0.6 0.07 68/.28) 60%,transparent);filter:blur(26px);transform:skewX(-24deg) translateX(5%)}.crew img{position:relative;width:100%;max-width:750px}
+.fam .t{padding:clamp(4.4rem,7.4vw,7rem) 0 4.5rem}.fam .t p:first-child{margin-top:0;font-size:1.16rem}.fam p{margin-top:1.2rem}.names{list-style:none;padding:0;margin-top:1.7rem;border-top:1.5px solid var(--ink)}.names li{padding:.6rem 0;border-bottom:1px solid oklch(0.55 0.06 65);font-weight:700}
+/* where */
+.where{padding:clamp(4.5rem,8vw,7rem) 0}.where .w{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem 5rem}.now{list-style:none;padding:0;margin-top:1.6rem}.now li{font:400 clamp(2rem,4.4vw,3.7rem)/1.2 Prata,serif}.where h2{font-size:clamp(1.5rem,2.2vw,1.9rem)}.done{list-style:none;padding:0;margin-top:1.6rem}.done li{padding:.55rem 0;border-bottom:1px solid var(--rule);font-weight:600}.where .aw{margin-top:2.2rem;max-width:34rem;color:var(--ink2)}
+/* contact */
+.con{background:var(--sheet);color:var(--paper);padding:clamp(4.5rem,8vw,7rem) 0;background-image:linear-gradient(oklch(0.9 0.03 240/.07) 1px,transparent 1px),linear-gradient(90deg,oklch(0.9 0.03 240/.07) 1px,transparent 1px);background-size:44px 44px}
+.con .w{display:grid;grid-template-columns:1fr 1.25fr;gap:4rem}.con .big{display:inline-flex;align-items:center;min-height:52px;font:400 clamp(1.9rem,3.2vw,2.7rem)/1.2 Prata,serif;text-decoration:none;margin-top:1.4rem}.con .big:hover{text-decoration:underline;text-decoration-color:var(--orange)}.con .ml{display:inline-flex;align-items:center;min-height:44px;font-weight:700}.con address{font-style:normal;margin-top:1.2rem}
+form{background:var(--paper);color:var(--ink);display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--ink)}form>label{padding:.85rem 1.1rem .5rem;border-bottom:1px solid var(--ink);font-weight:800;font-size:.95rem;display:block}form>label:nth-child(3){border-right:1px solid var(--ink)}form>label:nth-child(3){border-left:0}.full{grid-column:1/-1}
+form input,form select,form textarea{display:block;width:100%;border:0;background:none;font:500 1.06rem/1.5 Mulish,sans-serif;color:var(--ink);min-height:44px;padding:.2rem 0;border-radius:0}form textarea{min-height:118px;resize:vertical}form>label:focus-within{background:oklch(0.95 0.03 70)}form :focus-visible{outline:0}form>label:focus-within{box-shadow:inset 0 0 0 3px var(--orange)}
+.sub{padding:1rem 1.1rem;display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap}.sub p{flex:1 1 14rem;font-weight:600;font-size:.96rem}form .btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+footer{background:var(--sheet-deep);color:oklch(0.88 0.02 245);padding:1.4rem 0}footer .w{display:flex;flex-wrap:wrap;gap:.4rem 1.8rem;justify-content:space-between;align-items:center}footer a{display:inline-flex;align-items:center;min-height:44px;margin-left:1.6rem;text-decoration:none}footer a:hover{text-decoration:underline}
+@media(max-width:1180px){.tb{grid-template-columns:1fr 1fr}.cell{border-bottom:1px solid var(--ink)}.tb .cell:nth-child(2){border-right:0}.tb .cell:nth-child(n+3){border-bottom:0}.hero{min-height:880px}}
+@media(max-width:1000px) and (min-width:769px){.lead{width:40vw}.lead p{max-width:19rem}.nav-links{gap:1.1rem}.nav-links a{font-size:.88rem;white-space:nowrap}.nav-links .call{padding:0 .8rem}#nav>a img{width:160px}}
+@media(max-width:900px){.fam .w,.con .w,.where .w{grid-template-columns:1fr;gap:0}.fam .t{padding:2.4rem 0 3rem;order:2}.who{padding-top:4rem}.crew{padding-top:2rem}.crew img{max-width:min(750px,100%)}.con form{margin-top:2.6rem}.where .w{gap:3rem}.row{grid-template-columns:2fr .5fr .6fr .8fr .8fr 2fr 24px}.ask h2,.ask .in{grid-column:1/-1}.ask .in{margin-top:1rem}.body{grid-template-columns:min(400px,45%) 1fr}}
+@media(max-width:768px){
+ #nav{height:64px}#nav>a img{width:169px}.nav-toggle{display:block}.nav-links{display:none;position:fixed;inset:0;background:var(--sheet);color:var(--paper);flex-direction:column;align-items:flex-start;justify-content:center;gap:.4rem;padding:5rem 1.6rem 2rem;z-index:1}.nav-links.open{display:flex}.nav-links a{font:400 2.05rem/1.2 Prata,serif;min-height:58px}.nav-links .call{background:var(--orange);color:var(--ink);font:800 1.15rem Mulish,sans-serif;margin-top:1.4rem;padding:0 1.5rem}
+ #nav.on{color:var(--paper);background:var(--sheet);border-color:transparent}
+ .hero{min-height:0}.lead{position:relative;left:auto;top:auto;width:auto;padding:2.3rem 1.25rem 0}h1{font-size:clamp(2.55rem,11.4vw,3.6rem)}.lead p{font-size:1.06rem;margin-top:1rem}.lead .btn{margin-top:1.3rem}.view:after{content:"";display:block;height:calc(75vw + 1.2rem)}
+ .tb{grid-template-columns:1fr}.wash{left:1.25rem;right:1.25rem;width:auto;bottom:1rem}.cell,.tb .cell:nth-child(n){border-right:0;border-bottom:1px solid var(--ink);padding:1.05rem 1.25rem 1.15rem}.tb .cell:last-child{border-bottom:0}.seg label{flex:1 1 30%}.match{display:flex;flex-direction:column}
+ .ask-g{display:block}.ask .ask-g figure:nth-of-type(n){margin-top:2.4rem}.ask .ask-g figure:nth-of-type(n) img{aspect-ratio:1.3}
+ .hd{display:none}.plans .top{margin-bottom:1.2rem}.plans details:first-of-type{border-top:2px solid var(--ink)}.row{grid-template-columns:1fr 24px;gap:.1rem .8rem}.row>span:not(.sm),.row>.bar{display:none}.row .sm{display:block;grid-column:1;grid-row:2;font-size:.95rem;color:var(--ink2);font-weight:600}.row i{grid-column:2;grid-row:1/3}.plans summary{padding:.85rem 0}.body{grid-template-columns:1fr;gap:1.1rem}.bar.mob{display:flex;margin-top:1rem}
+ .con .w>div .big{margin-top:1rem}footer div a:first-child{margin-left:0}
+}
+@media(min-width:769px){.bar.mob{display:none}}
+@media(max-width:480px){form{grid-template-columns:1fr}form>label:nth-child(3){border-right:0}.sub .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav id="nav" aria-label="Main"><a href="#top" aria-label="Amyx Homes, back to top"><img src="assets/logo.png" width="338" height="84" alt="Amyx Homes, Experience Excellence"></a>
+<button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i></i><i></i></button>
+<ul class="nav-links" id="links"><li><a href="#ask">Your changes</a></li><li><a href="#plans">Floor plans</a></li><li><a href="#family">The family</a></li><li><a href="#where">Where we build</a></li><li><a class="call" href="tel:+12089395665">(208) 939-5665</a></li></ul></nav>
+<main id="top">
+<section class="hero">
+<div class="view">
+<div class="stage"><picture><source media="(max-width:600px)" srcset="assets/scene-poster-m.webp"><img class="scene-poster" src="assets/scene-poster.webp" alt="A finished Amyx home with three garage doors in three heights and a timber gable, its left side still a white-line blueprint drawing"></picture><canvas data-scene aria-hidden="true"></canvas></div>
+<div class="lead"><h1>Need that wall pushed out? Just ask.</h1><p>Pick one of our plans or draw your own with our design team. Amyx Homes builds custom homes in Boise, Eagle, Meridian, Nampa and Star.</p><a class="btn" href="#contact">Talk about your home</a></div>
+<label class="wash"><span>Drawing</span><input type="range" id="done" min="0" max="100" step="1" value="66" aria-label="From drawing to finished home"><span>Finished</span></label>
+</div>
+<div class="tb" aria-label="Plan your garage">
+<fieldset class="cell"><legend>What do you need to park?</legend><div class="seg"><label><input type="radio" name="park" value="cars"><span>Cars</span></label><label><input type="radio" name="park" value="boat"><span>A boat</span></label><label><input type="radio" name="park" value="rv" checked><span>An RV</span></label><label><input type="radio" name="park" value="long"><span>A long RV</span></label><label><input type="radio" name="park" value="both"><span>RV and boat</span></label></div></fieldset>
+<div class="cell"><label for="push" style="display:flex;justify-content:space-between;font-weight:800;font-size:.98rem;line-height:1.35">Push the wall back <output id="po" for="push">+4 ft</output></label><input type="range" id="push" min="0" max="12" step="1" value="4" aria-label="Push the back wall out, in feet"><p class="fine">Zero is the plan as drawn.</p></div>
+<div class="cell plan"><b>That garage from above, to scale</b><svg id="pl" viewBox="0 0 330 122" role="img" aria-labelledby="plt"><title id="plt">Garage bay 42 feet deep with 4 feet added</title><g></g></svg></div>
+<div class="cell match" aria-live="polite"><p>The plan with that garage</p><strong id="mn">The Greylock</strong><p id="mt">RV garage 42 feet deep with an 11x14 door. 3 bed, 3 bath, 2,260&nbsp;sq&nbsp;ft.</p><a id="ml" href="#greylock">See the plan</a></div>
+</div>
+</section>
+
+<section class="ask" id="ask"><div class="w ask-g">
+<h2>It is as simple as asking.</h2><p class="in">Our plans are a starting point. Move a wall, stretch the garage, change the finishes. If you would rather start from nothing, our design team will draw it with you.</p>
+<figure><img src="assets/arlington-front.webp" width="1400" height="1050" alt="A dark blue Amyx home with wide and single white garage doors, stone trim and an arched window" loading="lazy"><figcaption><b>How about a super-sized garage?</b>Make your garage the right size for you.</figcaption></figure>
+<figure><img src="assets/great-room.webp" width="800" height="600" alt="A long great room with oak floors, a stone fireplace and a wall of windows" loading="lazy"><figcaption><b>Need more room to live in?</b>Tell us which wall is in your way.</figcaption></figure>
+<figure><img src="assets/kitchen.webp" width="800" height="600" alt="A kitchen island in pale wood facing a stacked stone fireplace, with beams above" loading="lazy"><figcaption><b>Need help with selections?</b>Our in-house designer is here to help you along the way.</figcaption></figure>
+<figure><img src="assets/bath.webp" width="800" height="600" alt="A bathroom with a freestanding tub, walnut vanity and hexagon tile" loading="lazy"><figcaption><b>Tile, tub, cabinets</b>Bring a photo of what you like and start there.</figcaption></figure>
+</div></section>
+
+<section class="plans" id="plans"><div class="w"><div class="top"><h2>Eight plans to start from</h2><p>Smallest to largest. The blue bars show the longest garage bay, drawn to scale with each other.</p></div>
+<div class="row hd" aria-hidden="true"><span>Plan</span><span>Bed</span><span>Bath</span><span>Garage</span><span>Sq ft</span><span>Longest bay</span><span></span></div>
+<details name="plan" open id="greylock"><summary class="row"><h3>The Greylock</h3><span class="sm">3 bed, 3 bath, 2,260 sq ft</span><span>3</span><span>3</span><span>3</span><span>2,260</span><span class="bar"><u style="--d:42"></u><em>42 ft</em></span><i aria-hidden="true"></i></summary><div class="body"><img src="assets/greylock.webp" width="400" height="200" alt="A Greylock with a wide two-car door and a tall RV door on the right" loading="lazy"><div><p>2 car plus RV. 3 bed, one being a guest suite. Split bedrooms, granite countertops, stainless steel appliances and an open great room. The RV garage is 42 feet deep with an 11x14 door.</p><span class="bar mob"><u style="--d:42"></u><em>42 ft</em></span><button class="txt" type="button" data-show="rv">Draw this garage</button></div></div></details>
+<details name="plan" id="sicily"><summary class="row"><h3>The Sicily</h3><span class="sm">3 bed, 2.5 bath, 2,280 sq ft</span><span>3</span><span>2.5</span><span>3</span><span>2,280</span><span class="bar"><u style="--d:29"></u><em>29 ft</em></span><i aria-hidden="true"></i></summary><div class="body"><img src="assets/sicily.webp" width="400" height="200" alt="A Sicily with stone along the front and a tall boat bay" loading="lazy"><div><p>Single level plus an office, with a large eating nook and rock around the fireplace. Large covered back patio. 2 car garage plus a boat bay, 29 feet deep with a 12x12 door.</p><span class="bar mob"><u style="--d:29"></u><em>29 ft</em></span><button class="txt" type="button" data-show="boat">Draw this garage</button></div></div></details>
+<details name="plan" id="churchill"><summary class="row"><h3>The Churchill</h3><span class="sm">3 bed, 2 bath, 2,309 sq ft</span><span>3</span><span>2</span><span>3</span><span>2,309</span><span class="bar"><em style="font-weight:500">Three-bay garage</em></span><i aria-hidden="true"></i></summary><div class="body t"><div><p>Ask us about this one. Call and we will walk you through the drawing.</p><a class="txt" style="display:inline-flex;align-items:center" href="#contact" data-plan="The Churchill">Ask about The Churchill</a></div></div></details>
+<details name="plan" id="payette"><summary class="row"><h3>The Payette RV</h3><span class="sm">3 bed, 3.5 bath, 2,512 sq ft</span><span>3</span><span>3.5</span><span>3</span><span>2,512</span><span class="bar"><em style="font-weight:500">RV garage included</em></span><i aria-hidden="true"></i></summary><div class="body"><img src="assets/payette.webp" width="400" height="200" alt="A Payette RV with gabled front, stone base and side garage" loading="lazy"><div><p>Split bedrooms and a den, with a huge back patio for entertaining. The mud room, laundry, master closet and master bath all connect. 2 car plus RV garage.</p><a class="txt" style="display:inline-flex;align-items:center" href="#contact" data-plan="The Payette RV">Ask about The Payette RV</a></div></div></details>
+<details name="plan" id="patton"><summary class="row"><h3>The Patton Double RV</h3><span class="sm">3 bed, 3.5 bath, 2,589 sq ft</span><span>3</span><span>3.5</span><span>4</span><span>2,589</span><span class="bar"><u style="--d:55"></u><em>55 ft</em></span><i aria-hidden="true"></i></summary><div class="body"><img src="assets/patton.webp" width="400" height="200" alt="A Patton Double RV with a timber gable and three garage doors" loading="lazy"><div><p>Guest bedrooms 2 and 3 are en-suites, and the office is tucked away in the back of the home for privacy. 2 car garage, a 41 foot boat bay with a 10x12 door and a 55 foot RV bay with a 12x14 door.</p><span class="bar mob"><u style="--d:55"></u><em>55 ft</em></span><button class="txt" type="button" data-show="both">Draw this garage</button></div></div></details>
+<details name="plan" id="arlington"><summary class="row"><h3>The Arlington</h3><span class="sm">3 bed, 3.5 bath, 2,806 sq ft</span><span>3</span><span>3.5</span><span>4 or RV</span><span>2,806</span><span class="bar"><em style="font-weight:500">RV garage available</em></span><i aria-hidden="true"></i></summary><div class="body"><img src="assets/arlington.webp" width="800" height="400" alt="An Arlington in dark blue stucco with white garage doors and stone" loading="lazy"><div><p>Formal dining or flex space and an office. 10 foot ceilings and 8 foot doors, a large island and a walk-in pantry. Available with a 4 car or RV garage.</p><a class="txt" style="display:inline-flex;align-items:center" href="#contact" data-plan="The Arlington">Ask about The Arlington</a></div></div></details>
+<details name="plan" id="bastogne"><summary class="row"><h3>The Bastogne RV</h3><span class="sm">3 bed, 2.5 bath, 2,919 sq ft</span><span>3</span><span>2.5</span><span>3</span><span>2,919</span><span class="bar"><u style="--d:65"></u><em>65 ft</em></span><i aria-hidden="true"></i></summary><div class="body"><img src="assets/bastogne.webp" width="400" height="200" alt="A Bastogne RV with a red maple out front and a tall RV bay" loading="lazy"><div><p>Two stories with the master and an office on the main level and a bonus loft upstairs. 2 car garage with a 65 foot deep RV garage.</p><span class="bar mob"><u style="--d:65"></u><em>65 ft</em></span><button class="txt" type="button" data-show="long">Draw this garage</button></div></div></details>
+<details name="plan" id="midway"><summary class="row"><h3>The Midway</h3><span class="sm">4 bed, 3.5 bath, 2,990 sq ft</span><span>4</span><span>3.5</span><span>3</span><span>2,990</span><span class="bar"><em style="font-weight:500">Three-bay garage</em></span><i aria-hidden="true"></i></summary><div class="body"><img src="assets/midway.webp" width="800" height="400" alt="A two-story Midway in white board and batten with dark brick" loading="lazy"><div><p>Four bedrooms plus an office and an upstairs rec room. 12 foot ceiling in the great room, 10 foot elsewhere on the main level, and 8 foot doors.</p><button class="txt" type="button" data-show="cars">Draw this garage</button></div></div></details>
+</div></section>
+
+<section class="fam" id="family"><div class="w"><div class="who"><h2>Four generations of building here</h2><div class="crew"><img src="assets/team.webp" width="757" height="420" alt="The five-person Amyx Homes team standing side by side in black Amyx polos, arms folded"></div></div>
+<div class="t"><p>Todd Amyx has been at the helm for the last 25 years. Now he is handing it to his children, Anthony Mattucci and Sidney Kerbs, who grew up immersed in the construction industry.</p><p>The company brings together over 30 years of experience in custom home building.</p><ul class="names" aria-label="The team"><li>Todd Amyx</li><li>Troy Amyx</li><li>Anthony Mattucci</li><li>Sidney Kerbs</li><li>Sam Geary</li></ul></div></div></section>
+
+<section class="where" id="where"><div class="w"><div><h2>Building now</h2><ul class="now"><li>Whitecliffe</li><li>Terra View</li></ul><p class="aw">Ask us which lots are open. BusinessRate named Amyx Homes a Top 3 Custom Home Builder for 2026 in Meridian, Idaho.</p></div><div><h2>Sold out</h2><ul class="done"><li>Avimor</li><li>Sawtooth Creek</li><li>Alpine Pointe</li><li>London Park</li><li>Bridgetower West</li></ul></div></div></section>
+
+<section class="con" id="contact"><div class="w"><div><h2>Tell us what you would change</h2><a class="big" href="tel:+12089395665">(208) 939-5665</a><br><a class="ml" href="mailto:anthony@amyxhomes.com">anthony@amyxhomes.com</a><address>13967 W Wainwright Dr #102<br>Boise, ID 83713</address></div>
+<form novalidate><label class="full">What are you after?<select name="interest"><option>Building a home</option><option>Purchasing a home</option><option>Relocating to the area</option><option>Lot availability</option></select></label><label class="full">Name<input name="name" autocomplete="name"></label><label>Email<input type="email" name="email" autocomplete="email"></label><label>Phone<input type="tel" name="phone" autocomplete="tel"></label><label class="full">Your changes<textarea name="msg" id="msg">Garage that fits an RV, like the Greylock, with the back wall pushed out 4 ft.</textarea></label><div class="full sub"><button class="btn" type="submit">Send it to Amyx</button><p id="note" role="status">Your garage choices are filled in above.</p></div></form></div></section>
+</main>
+<footer><div class="w"><span>Amyx Homes, Boise, Idaho</span><div><a href="#plans">Floor plans</a><a href="#family">The family</a><a href="#contact">Contact</a></div></div></footer>
+<script>
+(()=>{const $=s=>document.querySelector(s),nav=$('#nav'),t=$('.nav-toggle'),l=$('.nav-links');
+const menu=o=>{l.classList.toggle('open',o);nav.classList.toggle('on',o);t.setAttribute('aria-expanded',o);t.setAttribute('aria-label',o?'Close menu':'Open menu');document.documentElement.style.overflow=o?'hidden':''};
+t.onclick=()=>menu(!l.classList.contains('open'));l.onclick=e=>{if(e.target.closest('a'))menu(false)};addEventListener('keydown',e=>{if(e.key==='Escape'&&l.classList.contains('open')){menu(false);t.focus()}});
+const P={cars:['The Midway','Three-bay garage for daily drivers. 4 bed, 3.5 bath, 2,990 sq ft.','midway','three cars'],boat:['The Sicily','Boat bay 29 feet deep with a 12x12 door. 3 bed, 2.5 bath, 2,280 sq ft.','sicily','a boat'],rv:['The Greylock','RV garage 42 feet deep with an 11x14 door. 3 bed, 3 bath, 2,260 sq ft.','greylock','an RV'],long:['The Bastogne RV','RV garage 65 feet deep. 3 bed, 2.5 bath, 2,919 sq ft.','bastogne','a long RV'],both:['The Patton Double RV','55 foot RV bay with a 12x14 door, plus a 41 foot boat bay. 3 bed, 3.5 bath, 2,589 sq ft.','patton','an RV and a boat']};
+const DOORS={cars:[1,0,0],boat:[0,1,0],rv:[0,0,1],long:[0,0,1],both:[0,1,1]},BAY={cars:[0],boat:[29],rv:[42],long:[65],both:[55,41]},done=$('#done');
+// plan drawing: 3.9 units to the foot, door on the left
+const draw=(p,v)=>{const k=3.9,b=BAY[p],h=b.length>1?34:46,x=6;let o='';b.forEach((d,i)=>{const y=6+i*(h+4),known=d>0,D=known?d:36,X=x+D*k,E=X+v*k;
+o+=`<path class="th ds" d="M${x} ${y}V${y+h}"/><path class="wl" d="M${x} ${y}H${X}${v?'':'V'+(y+h)}M${x} ${y+h}H${X}"/>`;
+if(v){let q='';for(let a=X+5;a<E+h;a+=7){const x1=Math.min(a,E),y1=y+a-x1,x2=Math.max(a-h,X),y2=y+a-x2;if(y1<y+h)q+=`M${x1} ${y1}L${x2} ${y2}`}o+=`<path class="ht" d="${q}"/><path class="th ds" d="M${X} ${y}V${y+h}"/><path class="ad" d="M${X} ${y}H${E}V${y+h}H${X}"/>`}
+if(!known)o+=`<path d="M${x+64} ${y-4}l8 ${h/2}l-6 4l8 ${h/2+4}h12l-8 -${h/2+4}l6 -4l-8 -${h/2}z" fill="var(--paper)"/><path class="th" d="M${x+64} ${y-4}l8 ${h/2}l-6 4l8 ${h/2+4}M${x+76} ${y-4}l8 ${h/2}l-6 4l8 ${h/2+4}"/>`;
+if(b.length>1)o+=`<text x="${x+12}" y="${y+h/2+5}">${i?'Boat':'RV'}, ${d} ft${v?' +'+v:''}</text>`;else{const Y=y+h+20;o+=`<path class="th" d="M${x} ${Y}H${E}M${x} ${Y-6}V${Y+6}M${X} ${Y-6}V${Y+6}M${E} ${Y-6}V${Y+6}"/><text x="${(x+X)/2}" y="${Y+19}" text-anchor="middle">${known?d+' ft':'Ask us the depth'}</text>`+(v?`<text class="ot" x="${Math.min((X+E)/2,308)}" y="${Y+19}" text-anchor="middle">+${v} ft</text>`:'')}});
+$('#pl g').innerHTML=o;$('.plan b').textContent=b[0]?'That garage from above, to scale':'That garage from above';$('#plt').textContent=b[0]?'Garage bay '+b.join(' and ')+' feet deep'+(v?' with '+v+' feet added':''):'Garage bay, depth not posted'+(v?', with '+v+' feet added':'')};
+const push=$('#push'),msg=$('#msg');let typed=false;msg.oninput=()=>typed=true;
+const sync=()=>{const p=$('[name=park]:checked').value,v=+push.value,d=P[p];$('#po').textContent='+'+v+' ft';push.setAttribute('aria-valuetext',v+' feet');$('#mn').textContent=d[0];$('#mt').textContent=d[1];$('#ml').href='#'+d[2];if(!typed)msg.value='Garage that fits '+d[3]+', like '+d[0].replace('The','the')+(v?', with the back wall pushed out '+v+' ft':'')+'.';draw(p,v);window.__home?.set({done:+done.value/100,doors:DOORS[p]})};
+push.oninput=done.oninput=sync;document.querySelectorAll('.tb [type=radio]').forEach(e=>e.onchange=sync);document.addEventListener('scene-ready',sync);sync();
+const open=id=>{const d=document.getElementById(id);if(d&&d.tagName==='DETAILS')d.open=true};$('#ml').onclick=e=>open(e.currentTarget.hash.slice(1));
+document.querySelectorAll('[data-show]').forEach(b=>b.onclick=()=>{$('[name=park][value='+b.dataset.show+']').checked=true;sync();$('#top').scrollIntoView();$('[name=park]:checked').focus({preventScroll:true})});
+document.querySelectorAll('[data-plan]').forEach(a=>a.onclick=()=>{if(!typed)msg.value='I would like to know more about '+a.dataset.plan+'.'});
+$('form').onsubmit=e=>{e.preventDefault();$('#note').textContent='This is a preview, so the form is not connected yet. Call (208) 939-5665.'};
+})();
+</script>
+<script src="assets/scene.js" defer></script>
+</body>
+</html>
